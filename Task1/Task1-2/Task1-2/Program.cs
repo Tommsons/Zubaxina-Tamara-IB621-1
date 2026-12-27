@@ -1,9 +1,8 @@
 ﻿namespace Task1_2
-
 {
     static void Main(string[] args)
     {
-        Console.Write("Введите объем информации в байтах (V): ");///фф
+        Console.Write("Введите объем информации в байтах (V): ");
         double v = Convert.ToDouble(Console.ReadLine());
         double megabytes = v / (1024 * 1024);
         double gigabytes = v / (1024 * 1024 * 1024);
@@ -15,4 +14,3 @@
         Console.ReadKey();
     }
 }
-
