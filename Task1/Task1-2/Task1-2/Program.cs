@@ -8,6 +8,7 @@
         double gigabytes = v / (1024 * 1024 * 1024);
         Console.WriteLine();
         Console.WriteLine("Объем в мегабайтах: " + megabytes);
+
         Console.WriteLine("Объем в гигабайтах: " + gigabytes);
         Console.WriteLine();
         Console.WriteLine("Нажмите любую клавишу для выхода...");
